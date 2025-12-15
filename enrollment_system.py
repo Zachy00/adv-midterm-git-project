@@ -43,7 +43,7 @@ print(f"Number of Subjects: {num_subjects}")
 print(f"Rate per Subject: PHP {rate_per_subject}")
 print(f"Total Payment: PHP {total_payment}")
 
-
+print("Feature Update: Enrollment system improved.")
 
 
 
